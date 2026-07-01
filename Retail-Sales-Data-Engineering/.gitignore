@@ -1,0 +1,85 @@
+
+# Retail Sales Data Engineering Platform
+# .gitignore
+
+# Build Output
+target/
+project/target/
+project/project/
+project/boot/
+
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+
+# Scala
+*.class
+*.tasty
+*.semanticdb
+.metals/
+.bloop/
+
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+
+# Hive
+warehouse/
+
+
+# Logs
+logs/
+*.log
+
+
+# Output Data
+output/
+bronze/
+silver/
+gold/
+
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# Environment Files
+.env
+.env.*
+
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+
+# Miscellaneous
+*.swp
+*.swo
+*.pid
+*.seed          
